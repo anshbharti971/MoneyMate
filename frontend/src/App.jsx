@@ -7,7 +7,7 @@ import {
 } from "recharts";
 import "./App.css";
 
-const API = "http://localhost:5000/api/transactions";
+const API = "https://moneymate-backend-wew6.onrender.com/api/transactions";
 const COLORS = ["#7667f5", "#f59e0b", "#10b981", "#ef4444", "#06b6d4", "#a78bfa"];
 
 function App() {
